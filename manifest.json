@@ -1,0 +1,44 @@
+{
+  "1": {
+    "name": "软锁（只能打地铁）.zip",
+    "human": "525.3 MB",
+    "url": "https://a0e0f60c1d293ac8c.app.workbuddy.host/plan1.qje?sharecode=4XXEFSTZC5",
+    "size": 550821852,
+    "sha256": "d0f3b55953307c7182d16956e003d5673b411deceb73ce1bbdb76377474a4889",
+    "enc": "sye3",
+    "sye_url": "https://a0e0f60c1d293ac8c.app.workbuddy.host/plan1.qje?sharecode=4XXEFSTZC5",
+    "sye_sha256": "d0f3b55953307c7182d16956e003d5673b411deceb73ce1bbdb76377474a4889",
+    "sye_size": 550821852,
+    "plain_sha256": "bfa7eb173f638370454bb8f27bf989f3521fd3d038f2ab42f34ee23e39d7c8f3",
+    "plain_size": 550821826,
+    "pkg_ec_pub": "3059301306072a8648ce3d020106082a8648ce3d03010703420004dac161e7a84879b8a6ed70f5ec03cf1f444404240ead072217158a4b70c9de62866899cc66a7cca4735847077bac15a5d9168eb177f14c7a1eb5bd55cd6de032"
+  },
+  "2": {
+    "name": "强锁.zip",
+    "human": "525.3 MB",
+    "url": "https://a0e0f60c1d293ac8c.app.workbuddy.host/plan2.qje?sharecode=4XXEFSTZC5",
+    "size": 550825908,
+    "sha256": "8aeef29270de951d5489421bf0283e54eedce2b0d9a4224fcdedef9790011723",
+    "enc": "sye3",
+    "sye_url": "https://a0e0f60c1d293ac8c.app.workbuddy.host/plan2.qje?sharecode=4XXEFSTZC5",
+    "sye_sha256": "8aeef29270de951d5489421bf0283e54eedce2b0d9a4224fcdedef9790011723",
+    "sye_size": 550825908,
+    "plain_sha256": "b3d30ee6a0b03a4462a3fa0f291939cc12c941ed7602ff051b5c3517c3979748",
+    "plain_size": 550825882,
+    "pkg_ec_pub": "3059301306072a8648ce3d020106082a8648ce3d03010703420004dac161e7a84879b8a6ed70f5ec03cf1f444404240ead072217158a4b70c9de62866899cc66a7cca4735847077bac15a5d9168eb177f14c7a1eb5bd55cd6de032"
+  },
+  "3": {
+    "name": "",
+    "human": "",
+    "url": "",
+    "size": 0,
+    "sha256": "",
+    "enc": "",
+    "sye_url": "",
+    "sye_sha256": "",
+    "sye_size": 0,
+    "plain_sha256": "",
+    "plain_size": 0,
+    "pkg_ec_pub": ""
+  }
+}
