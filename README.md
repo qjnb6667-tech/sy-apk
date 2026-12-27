@@ -1,0 +1,2 @@
+# sy-apk
+SY resources
